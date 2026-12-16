@@ -1,0 +1,17 @@
+name: CI
+on: [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  community:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: |
+          for file in profile/README.md SECURITY.md CONTRIBUTING.md CODE_OF_CONDUCT.md LICENSE .github/PULL_REQUEST_TEMPLATE.md .github/ISSUE_TEMPLATE/*.md; do
+            test -s "$file"
+          done
+          grep -q 'support@tempmail.here' SECURITY.md
+          grep -q '/api/v1/usage' profile/README.md

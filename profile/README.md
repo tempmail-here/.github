@@ -16,14 +16,16 @@ curl --fail --silent --show-error https://tempmail.here/api/v1/usage -H "Authori
 
 Usage checks count toward the minute limit and leave your monthly allowance unchanged. Each successful inbox, message or download request costs one call, including an empty message list. Use a write key only when creating or deleting resources.
 
-## Source installations
+## Install an SDK
 
-| Language | Install from source |
+Run the Go command in your application module. For Python, Node.js and PHP, clone the linked repository and run the commands in its root directory.
+
+| Language | Installation |
 | --- | --- |
 | [Python 3.11+](https://github.com/tempmail-here/tempmail-python) | `python -m pip install .` |
 | [JavaScript and TypeScript on Node.js 22+](https://github.com/tempmail-here/tempmail-node) | `npm ci` then `npm pack`. Install the resulting archive in your project. |
 | [PHP 8.2+](https://github.com/tempmail-here/tempmail-php) | Enable cURL and run `composer install`. |
-| [Go 1.23+](https://github.com/tempmail-here/tempmail-go) | In your app module, run `go mod edit -replace github.com/tempmail-here/tempmail-go=../tempmail-go` then `go get github.com/tempmail-here/tempmail-go`. |
+| [Go 1.23+](https://github.com/tempmail-here/tempmail-go) | `go get github.com/tempmail-here/tempmail-go@v0.1.0` |
 
 [Try the offline examples](https://github.com/tempmail-here/tempmail-examples) to learn cursor pagination in each language without using an API key.
 

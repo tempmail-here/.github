@@ -18,12 +18,16 @@ Usage checks count toward the minute limit and leave your monthly allowance unch
 
 ## Source installations
 
-| Language | Install from the linked checkout |
+| Language | Install from source |
 | --- | --- |
 | [Python 3.11+](https://github.com/tempmail-here/tempmail-python) | `python -m pip install .` |
 | [JavaScript and TypeScript on Node.js 22+](https://github.com/tempmail-here/tempmail-node) | `npm ci` then `npm pack`. Install the resulting archive in your project. |
+| [PHP 8.2+](https://github.com/tempmail-here/tempmail-php) | Enable cURL and run `composer install`. |
+| [Go 1.23+](https://github.com/tempmail-here/tempmail-go) | In your app module, run `go mod edit -replace github.com/tempmail-here/tempmail-go=../tempmail-go` then `go get github.com/tempmail-here/tempmail-go`. |
 
-Both clients list available domains, manage inboxes, wait for messages with a fixed budget, read message text and download attachments or original emails.
+[Try the offline examples](https://github.com/tempmail-here/tempmail-examples) to learn cursor pagination in each language without using an API key.
+
+All four clients list available domains, manage inboxes, wait for messages with a fixed budget, read message text and download attachments or original emails.
 
 ## Privacy and support
 

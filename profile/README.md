@@ -18,13 +18,13 @@ Usage checks count toward the minute limit and leave your monthly allowance unch
 
 ## Install an SDK
 
-Run the Go command in your application module. For Python, Node.js and PHP, clone the linked repository and run the commands in its root directory.
+Run the PHP or Go command in your project. For Python and Node.js, download the linked release file, verify it against the release’s `SHA256SUMS` and install it from the download directory.
 
 | Language | Installation |
 | --- | --- |
-| [Python 3.11+](https://github.com/tempmail-here/tempmail-python) | `python -m pip install .` |
-| [JavaScript and TypeScript on Node.js 22+](https://github.com/tempmail-here/tempmail-node) | `npm ci` then `npm pack`. Install the resulting archive in your project. |
-| [PHP 8.2+](https://github.com/tempmail-here/tempmail-php) | Enable cURL and run `composer install`. |
+| [Python 3.11+](https://github.com/tempmail-here/tempmail-python) | [Wheel](https://github.com/tempmail-here/tempmail-python/releases/tag/v0.1.0) · `python -m pip install ./tempmail_here-0.1.0-py3-none-any.whl` |
+| [JavaScript and TypeScript on Node.js 22+](https://github.com/tempmail-here/tempmail-node) | [Tarball](https://github.com/tempmail-here/tempmail-node/releases/tag/v0.1.0) · `npm install ./tempmail-here-sdk-0.1.0.tgz` |
+| [PHP 8.2+](https://github.com/tempmail-here/tempmail-php) | Enable cURL and run `composer require tempmail-here/sdk:0.1.0`. |
 | [Go 1.23+](https://github.com/tempmail-here/tempmail-go) | `go get github.com/tempmail-here/tempmail-go@v0.1.0` |
 
 [Try the offline examples](https://github.com/tempmail-here/tempmail-examples) to learn cursor pagination in each language without using an API key.
